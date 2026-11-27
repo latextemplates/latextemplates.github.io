@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>latextemplates — LaTeX templates for papers and theses</title>
+<meta name="description" content="Open-source LaTeX templates for IEEE, LNCS, ACM and Springer papers, and for Bachelor, Master and PhD theses.">
+<style>
+  :root {
+    --bg: #fafaf7; --fg: #1d1d1b; --muted: #5f5f5a; --card: #fff; --line: #e3e3dc; --accent: #0b6e4f;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ececea; --muted: #a3a39c; --card: #222220; --line: #34342f; --accent: #5fd0a6; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  a { color: var(--accent); }
+  main, header > div, footer { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { border-bottom: 1px solid var(--line); padding: 3.5rem 0 2.5rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 .75rem; letter-spacing: -.02em; }
+  header p { font-size: 1.15rem; color: var(--muted); max-width: 44rem; margin: 0 0 1.25rem; }
+  code { font-family: ui-monospace, "Cascadia Code", Menlo, monospace; font-size: .9em; }
+  pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .8rem 1rem; overflow-x: auto; margin: 0; }
+  h2 { font-size: 1.5rem; margin: 3rem 0 .25rem; }
+  h2 + p { color: var(--muted); margin: 0 0 1.25rem; }
+  .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem; display: flex; flex-direction: column; }
+  .card h3 { margin: .75rem 0 .25rem; font-size: 1.1rem; }
+  .card p { margin: 0 0 .75rem; color: var(--muted); font-size: .95rem; flex: 1; }
+  .card .links { font-size: .9rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+  .pages { display: flex; gap: .5rem; }
+  .pages a { flex: 1; min-width: 0; }
+  .pages img { width: 100%; height: auto; aspect-ratio: 210 / 297; object-fit: cover; object-position: top;
+               display: block; border: 1px solid var(--line); border-radius: 3px; background: #fff;
+               box-shadow: 0 2px 8px rgb(0 0 0 / .12); transition: transform .15s; }
+  .pages a:hover img { transform: translateY(-3px); }
+  ul.plain { padding-left: 1.1rem; }
+  ul.plain li { margin: .3rem 0; }
+  footer { color: var(--muted); font-size: .9rem; padding-top: 3rem; padding-bottom: 2rem; }
+  @media (max-width: 34rem) { .grid.wide { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>LaTeX templates that get the details right</h1>
+    <p>Open-source templates for computer-science papers and theses, preconfigured with modern packages for typography, cross-references, listings and bibliographies.
+      All are generated from one source and kept up to date with the latest TeX Live.</p>
+    <pre><code>npx -p yo -p generator-latex-template -c 'yo latex-template'</code></pre>
+  </div>
+</header>
+<main>
+  <h2 id="papers">Papers</h2>
+  <p>Ready-to-submit setups for the major computer-science publishers. Click a page to open the example PDF.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="pages"><a href="https://latextemplates.github.io/ieee-enhanced/paper.pdf"><img src="img/ieee-1.png" data-pdf="https://latextemplates.github.io/ieee-enhanced/paper.pdf" data-page="1" alt="First page of the IEEE example paper" loading="lazy"></a></div>
+      <h3>IEEE</h3>
+      <p>IEEE conferences and journals (IEEEtran).</p>
+      <div class="links"><a href="https://github.com/latextemplates/ieee-enhanced">Repository</a><a href="https://latextemplates.github.io/ieee-enhanced/">Website</a></div>
+    </div>
+    <div class="card">
+      <div class="pages"><a href="https://latextemplates.github.io/lncs-enhanced/paper.pdf"><img src="img/lncs-1.png" data-pdf="https://latextemplates.github.io/lncs-enhanced/paper.pdf" data-page="1" alt="First page of the LNCS example paper" loading="lazy"></a></div>
+      <h3>Springer LNCS</h3>
+      <p>Lecture Notes in Computer Science (llncs).</p>
+      <div class="links"><a href="https://github.com/latextemplates/lncs-enhanced">Repository</a><a href="https://latextemplates.github.io/lncs-enhanced/">Website</a></div>
+    </div>
+    <div class="card">
+      <div class="pages"><a href="https://latextemplates.github.io/acm-enhanced/paper.pdf"><img src="img/acm-1.png" data-pdf="https://latextemplates.github.io/acm-enhanced/paper.pdf" data-page="1" alt="First page of the ACM example paper" loading="lazy"></a></div>
+      <h3>ACM</h3>
+      <p>ACM conferences (acmart).</p>
+      <div class="links"><a href="https://github.com/latextemplates/acm-enhanced">Repository</a></div>
+    </div>
+    <div class="card">
+      <div class="pages"><a href="https://latextemplates.github.io/svjour-enhanced/paper.pdf"><img src="img/svjour-1.png" data-pdf="https://latextemplates.github.io/svjour-enhanced/paper.pdf" data-page="1" alt="First page of the Springer journal example paper" loading="lazy"></a></div>
+      <h3>Springer journals</h3>
+      <p>Springer journals (svjour3).</p>
+      <div class="links"><a href="https://github.com/latextemplates/svjour-enhanced">Repository</a><a href="https://latextemplates.github.io/svjour-enhanced/">Website</a></div>
+    </div>
+  </div>
+  <p>Also: <a href="https://github.com/latextemplates/LNI-enhanced">LNI</a> (GI Lecture Notes in Informatics) and
+    <a href="https://github.com/latextemplates/markdown-latex-quickstart">Markdown quick start</a> (write in Markdown, typeset with LaTeX).</p>
+
+  <h2 id="theses">Theses</h2>
+  <p>From the title page to the last chapter: structure, front matter and examples included.</p>
+  <div class="grid wide">
+    <div class="card">
+      <div class="pages">
+        <a href="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf"><img src="img/thesis-1.png" data-pdf="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf" data-page="1" alt="Title page of the thesis example" loading="lazy"></a>
+        <a href="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf#page=5"><img src="img/thesis-5.png" data-pdf="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf" data-page="5" alt="Table of contents of the thesis example" loading="lazy"></a>
+        <a href="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf#page=15"><img src="img/thesis-15.png" data-pdf="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf" data-page="15" alt="Introduction chapter of the thesis example" loading="lazy"></a>
+        <a href="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf#page=24"><img src="img/thesis-24.png" data-pdf="https://latextemplates.github.io/scientific-thesis-template/main-english.pdf" data-page="24" alt="Chapter page with a figure from the thesis example" loading="lazy"></a>
+      </div>
+      <h3>Scientific thesis</h3>
+      <p>Bachelor, Master and diploma theses, in English or German.</p>
+      <div class="links"><a href="https://github.com/latextemplates/scientific-thesis-template">Repository</a><a href="https://latextemplates.github.io/scientific-thesis-template/">Website</a></div>
+    </div>
+    <div class="card">
+      <div class="pages">
+        <a href="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf"><img src="img/diss-1.png" data-pdf="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf" data-page="1" alt="Title page of the dissertation example" loading="lazy"></a>
+        <a href="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf#page=9"><img src="img/diss-9.png" data-pdf="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf" data-page="9" alt="Table of contents of the dissertation example" loading="lazy"></a>
+        <a href="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf#page=13"><img src="img/diss-13.png" data-pdf="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf" data-page="13" alt="Introduction chapter of the dissertation example" loading="lazy"></a>
+        <a href="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf#page=25"><img src="img/diss-25.png" data-pdf="https://latextemplates.github.io/uni-stuttgart-dissertation-template/thesis-example-en.pdf" data-page="25" alt="Chapter page with a figure from the dissertation example" loading="lazy"></a>
+      </div>
+      <h3>PhD thesis, University of Stuttgart</h3>
+      <p>Unofficial dissertation template, including cover and spine.</p>
+      <div class="links"><a href="https://github.com/latextemplates/uni-stuttgart-dissertation-template">Repository</a></div>
+    </div>
+  </div>
+
+  <h2 id="tools">Tools</h2>
+  <p>What the templates are built from.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Template generator</h3>
+      <p>Pick document class, language, fonts and packages; get a ready template. All templates above are generated by it.</p>
+      <div class="links"><a href="https://github.com/latextemplates/generator-latex-template">Repository</a><a href="https://www.npmjs.com/package/generator-latex-template">npm</a></div>
+    </div>
+    <div class="card">
+      <h3>LaTeX snippets</h3>
+      <p>A runnable showcase of the packages the templates use, with rendered output for each snippet.</p>
+      <div class="links"><a href="https://latextemplates.github.io/latex-snippets/">Website</a></div>
+    </div>
+    <div class="card">
+      <h3>Package decisions</h3>
+      <p>Why a package was chosen over its alternatives, as architectural decision records.</p>
+      <div class="links"><a href="https://github.com/latextemplates/gadr-latex-packages">Repository</a></div>
+    </div>
+    <div class="card">
+      <h3>Thesis cover</h3>
+      <p>Cover page and affirmation for scientific works.</p>
+      <div class="links"><a href="https://github.com/latextemplates/scientific-thesis-cover">Repository</a><a href="https://latextemplates.github.io/scientific-thesis-cover/demo.pdf">Demo PDF</a></div>
+    </div>
+  </div>
+
+  <h2 id="more">More</h2>
+  <ul class="plain">
+    <li>All repositories: <a href="https://github.com/latextemplates/">github.com/latextemplates</a></li>
+    <li>German LaTeX tutorials: <a href="https://github.com/latextemplates/latex-tutorium">latex-tutorium</a>, <a href="https://github.com/latextemplates/abschlussarbeit-mit-latex">abschlussarbeit-mit-latex</a></li>
+    <li>Templates by others: <a href="https://github.com/uniba-dsg/dsg-templates">Distributed Systems Group, Bamberg</a>,
+      <a href="https://www.latextemplates.com/">LaTeXTemplates.com</a>,
+      <a href="https://tex.stackexchange.com/questions/1362/latex-template-gallery">TeX.SE template gallery</a></li>
+    <li>Inspiration: <a href="https://github.com/egeerardyn/awesome-LaTeX">awesome LaTeX</a>,
+      <a href="https://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends">showcase of beautiful typography</a>,
+      <a href="https://www.tug.org/texshowcase/">The TeX showcase</a></li>
+  </ul>
+</main>
+<footer>Contributions welcome — open an issue or pull request in the respective repository.</footer>
+</body>
+</html>

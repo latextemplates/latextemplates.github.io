@@ -1,7 +1,9 @@
-## Overview page on LaTeX templates
+# latextemplates.github.io
 
-This repository contains the index site hosted at http://latextemplates.github.io/.
-It should be an index to the repositories available at https://github.com/latextemplates.
+Homepage of the [latextemplates](https://github.com/latextemplates) organization, served at <https://latextemplates.github.io/>.
 
-Execute `gem install bundler`, `bundle install`, and `bundle exec jekyll serve` to serve this page locally at http://localhost:4000/.
-Source: https://help.github.com/articles/using-jekyll-with-pages/#installing-jekyll
+The page is plain `index.html`.
+`./build.sh` writes the site to `_site/` and renders the page previews from the example PDFs the templates publish (needs `curl` and `pdftoppm` from poppler-utils).
+To add a preview, add an `<img src="img/NAME.png" data-pdf="PDF-URL" data-page="N">` to `index.html`.
+
+GitHub Actions builds and deploys on every push to `main` and weekly, so the previews follow the templates.
