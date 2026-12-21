@@ -1,8 +1,9 @@
 name: Dependabot auto merge
 
+# Not pull_request_target: GitHub blocks it in public repositories by default.
+# For Dependabot pull requests, the permissions below grant the token write access.
 on:
-  pull_request_target:
-  workflow_dispatch:
+  pull_request:
 
 permissions:
   contents: write
@@ -11,7 +12,7 @@ permissions:
 jobs:
   dependabot:
     runs-on: ubuntu-latest
-    if: ${{ github.actor == 'dependabot[bot]' }}
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
     steps:
       - name: Auto-merge for Dependabot PRs
         run: gh pr merge --auto --squash "$PR_URL"
